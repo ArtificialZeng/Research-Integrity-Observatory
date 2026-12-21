@@ -1,0 +1,153 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When a retraction reaches the feed · 2026</title>
+<style>
+[hidden]{display:none!important}
+:root{--paper:#faf8f2;--ink:#1b2c34;--muted:#526168;--warm:#a53e1b;--cool:#126a60;--pale:#e5efec;--line:#c1c6bd}*{box-sizing:border-box}
+body{font:17px/1.68 system-ui,-apple-system,"PingFang SC",sans-serif;margin:0;background:var(--paper);color:var(--ink);font-variant-numeric:tabular-nums}
+main{margin:auto;max-width:998px;padding:28px 36px 64px}
+header,aside,.flex{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+header{border-top:4px solid;border-bottom:1px solid;padding:12px 0;font:700 13px ui-monospace,monospace;letter-spacing:.05em}
+header span{color:var(--warm);margin-right:16px;font-size:17px}
+.k{font:bold 13px/1.6 ui-monospace,monospace;color:var(--warm);margin:32px 0 12px;letter-spacing:.03em}
+h1{font-size:clamp(34px,5vw,55px);line-height:1.15;font-weight:770;margin:0 0 19px;letter-spacing:-.035em;text-wrap:balance}
+h2{font-size:clamp(24px,3.4vw,32px);line-height:1.27;margin:42px 0 16px;letter-spacing:-.03em;text-wrap:balance}
+p{margin:0 0 15px}.dek{font-size:clamp(18px,2.3vw,21px)}.cap,footer{font-size:14px;line-height:1.65;color:var(--muted)}
+a{color:var(--cool);text-underline-offset:3px;overflow-wrap:anywhere}
+button,input,select{max-width:100%;font:inherit;font-size:15px;color:var(--ink);background:#fffdf9;border:1px solid #839692;border-radius:5px;min-height:39px;padding:7px 12px}
+button,select{cursor:pointer}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ec8e40;outline-offset:3px}
+#lang{font:bold 14px system-ui;background:transparent}
+figure{margin:26px 0 10px;border-radius:6px;background:var(--ink);color:white;padding:24px 28px}
+figure b{color:#a5e6d2;font-size:21px;line-height:1.35}
+#choose{display:flex;gap:6px;flex-wrap:wrap}#choose button{color:white;background:transparent;font-size:14px;padding:6px 10px}
+.dates{margin-top:16px;display:flex;gap:8px}.dates button{font-size:14px;line-height:1.2}.dates button[aria-pressed=true]{background:var(--cool);color:white}#choose button[aria-pressed=true]{color:var(--ink);background:#a5e6d2;border-color:#a5e6d2;font-weight:680}
+#number{font-size:clamp(48px,6vw,70px);line-height:1.13;letter-spacing:-.04em;color:#a5e6d2;display:inline-block;margin-top:12px}
+#fraction{display:inline-block;font-size:17px;color:#d0dce0;margin-left:14px}
+#dots{display:grid;grid-template-columns:repeat(55,minmax(0,1fr));gap:2px 3px;margin:13px 0;height:196px}
+#dots i{background:#465762;border-radius:1px}#dots i.active{background:#9ae2cb}
+#unit{color:#e5eeee;font-size:14px;line-height:1.5}
+.warn{border-left:3px solid var(--warm);background:#f2e8df;padding:14px 18px;margin:22px 0}
+.box{background:white;border:1px solid var(--line);padding:20px 23px 18px;border-radius:6px}#search,#results,#examples{display:block;width:100%;text-overflow:ellipsis}#results{margin:7px 0 12px}#status{margin-top:10px}
+#head{font-weight:700;overflow-wrap:anywhere;margin:17px 0 8px}
+.timeline{margin:18px 0 12px;display:grid;gap:0;position:relative}
+.event{display:grid;grid-template-columns:133px 1fr;gap:6px 12px;padding:5px 0 13px 21px;position:relative;margin-left:6px;line-height:1.45;border-left:2px solid #bbccc9}
+.event:last-child{border-left-color:transparent;padding-bottom:3px}.event:before{content:"";width:11px;height:11px;position:absolute;top:10px;left:-6.5px;border-radius:8px;background:var(--cool)}
+.event:last-child:before{background:var(--warm)}.event strong{font-size:16px}.event a{font-size:14px;margin-left:10px}
+#selection{padding:12px 14px;background:var(--pale);font-weight:640;color:#12584c;line-height:1.45}
+#direct a{display:inline-block;margin-right:17px;font-size:14px}#direct{margin-top:12px}
+table{width:100%;border-collapse:collapse;font-size:16px;margin:17px 0}th,td{text-align:right;padding:12px 9px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}th{font-size:14px;background:var(--pale)}
+footer{border-top:2px solid var(--ink);margin-top:40px;padding-top:20px}footer a{display:inline-block;margin:10px 15px 0 0}
+@media(max-width:590px){main{padding:14px 4.5vw 40px}body{font-size:16px}header{font-size:11px;gap:5px}header span{margin-right:8px}
+figure,.box{padding:16px 13px}#dots{height:135px;gap:1px}#fraction{font-size:15px;margin-left:7px}figure b{font-size:17px}#choose{gap:5px}#choose button{font-size:13px;padding:4px 7px}
+.event{grid-template-columns:1fr;gap:1px;font-size:15px;padding-left:17px}.event a{margin-left:7px}.event strong{font-size:15px}th,td{font-size:13px;line-height:1.42;padding:8px 4px}
+.cap,footer{font-size:13px}button,input,select{font-size:14px;padding:7px 9px}.k{margin-top:24px}.warn{padding:12px 14px}}
+@media print{figure,.box{break-inside:avoid;print-color-adjust:exact}#lang,input,select{display:none!important}}
+</style></head>
+<body><main>
+<header><div><span>RW</span>SCIENCE　/　DATA AUDIT</div><button id="lang">English</button></header>
+<div class="k" id="over"></div><h1 id="title"></h1><p class="dek" id="intro"></p>
+<div class="dates"><button id="metricA"></button><button id="metricB"></button></div><figure style="margin-top:12px"><div class="flex"><b id="measure"></b><div id="choose"></div></div>
+<div aria-live="polite"><strong id="number"></strong><span id="fraction"></span></div>
+<div id="dots" aria-hidden="true"></div><div id="unit"></div></figure>
+<p class="cap" id="source"></p><p id="cross"></p><p id="warning" class="warn"></p>
+<h2 id="check"></h2><p id="how"></p>
+<section class="box">
+<select id="examples" aria-label="Example"></select>
+<div id="head"></div><div class="timeline" id="case"></div><p class="cap" id="casecap"></p>
+</section>
+<p id="scope" style="margin-top:18px"></p><p id="receipt"></p><p id="timing"></p><p id="contra" class="warn"></p>
+<h2 id="other"></h2><p id="history"></p><p id="difference"></p><p id="overlap"></p>
+<p class="cap"><a href="https://huggingface.co/datasets/jackkuo/pubmed_metadata/tree/3e44c70b498e776ebccb455da5a6e6e5c24e6924/2025">Archive · 2025-04-01</a>　<a href="https://europepmc.org/article/MED/39983466">PMID 39983466</a>　<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12331664/">PMC12331664</a></p>
+<p id="crosscheck"></p><h2 id="searchtitle"></h2><p id="hint"></p>
+<section class="box">
+<input id="search" type="search" autocomplete="off" autocorrect="off" spellcheck="false" aria-label="DOI or PubMed ID">
+<div id="status" class="cap" aria-live="polite"></div><select id="results" aria-label="Result"></select>
+<div id="record"><div id="selection"></div><div class="timeline" id="track"></div><div id="direct"></div></div></section>
+<p class="cap" id="ident" style="margin-top:10px"></p>
+<h2 id="annual"></h2><p id="rise"></p>
+<table><thead id="thead"></thead><tbody id="tbody"></tbody></table>
+<p id="trend" class="cap"></p><h2 id="limits"></h2>
+<p id="pool"></p><p id="priorwork"></p><p id="round"></p><p id="warned"></p>
+<footer><div id="credit"></div>
+<a href="https://gitlab.com/crossref/retraction-watch-data/-/tree/1dbe1d041cfe4962a22b2e1a0c3bb8188bd40107">Crossref · Retraction Watch</a>
+<a href="https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/">Crossref documentation</a>
+<a href="https://europepmc.org/RestfulWebService">Europe PMC</a>
+<a href="https://github.com/TanayPratapSingh/afterlife">Related research</a></footer></main>
+<script>
+const {items,examples,commits,copy}=@data;
+const $=id=>document.getElementById(id), L=(z,e)=>en?e:z, write=(id,z,e)=>$(id).textContent=L(z,e);
+let mode=8,en=true,days=180,key='22134754',sample=0;
+function renderDots(n){
+ days=n;$('choose').replaceChildren();
+ for(const opt of [30,90,180,365]){
+  const b=document.createElement('button');b.textContent=opt+L(' 天',' days');b.setAttribute('aria-pressed',opt===days);
+  b.onclick=()=>{renderDots(opt);$('choose').querySelector('[aria-pressed=true]').focus({preventScroll:true})};$('choose').append(b)
+ }
+ const total=items.filter(r=>r[mode]!==null).length;
+ const count=items.filter(r=>r[mode]!==null&&r[mode]>=n).length;
+ $('metricA').setAttribute('aria-pressed',mode===8);$('metricB').setAttribute('aria-pressed',mode===10);
+ if(mode===10)write('measure','从通知收录到首次出现','Index date to first match');
+ else write('measure',...copy.measure);
+ $('number').textContent=count.toLocaleString('en-US');$('fraction').textContent='/ '+total.toLocaleString('en-US')+'　·　'+(100*count/total).toFixed(1)+'%';
+ $('dots').innerHTML='<i class="active"></i>'.repeat(count)+'<i></i>'.repeat(total-count);
+ write('unit','每格代表一对原文与通知。浅绿色表示两日期相隔至少 '+n+' 天。','One cell per article and notice pair. Mint indicates a gap of at least '+n+' days.')
+}
+function anchor(href,label){const a=document.createElement('a');a.href=href;a.target='_blank';a.rel='noopener noreferrer';a.textContent=label;return a}
+function mark(box,when,desc,url,txt){
+ const d=document.createElement('div');d.className='event';const date=document.createElement('strong');date.textContent=when;
+ const a=document.createElement('div');a.textContent=desc;if(url)a.append(anchor(url,txt||L('核查','Source')));
+ d.append(date,a);$(box).append(d)
+}
+const git=(i)=>'https://gitlab.com/crossref/retraction-watch-data/-/blob/'+commits[i][1]+'/retraction_watch.csv';
+const pm=id=>'https://europepmc.org/article/MED/'+id;
+const getRow=k=>items.find(row=>row[0]===k);
+function showCase(){
+ const [k,c,pmc,rec,accept,pub,ref,word]=examples[sample];
+ const [id,n,d,nd,date,index,prev,first]=getRow(k);
+ $('case').replaceChildren();$('head').replaceChildren(anchor(pm(k),L('原文','Original')+' · '+d));
+ const article='https://pmc.ncbi.nlm.nih.gov/articles/'+pmc+'/';
+ mark('case',date,L('撤稿通知在线发表','Retraction notice published online'),pm(n));
+ mark('case',index,L('Europe PMC 首次收录通知','Europe PMC first indexed the notice'));
+ mark('case',rec,L('期刊收到引用原文的稿件','Citing journal received the manuscript'),article);
+ mark('case',accept,L('期刊接受稿件','Manuscript accepted'));
+ mark('case',pub,L('引用论文在线发表','Citing paper published online'),article+'#'+encodeURIComponent(ref),L('参考文献','Reference'));
+ mark('case',commits[first][0],L('首次在该 CSV 中找到相关标识','First matching identifier in this CSV'),git(first));
+ write('casecap','参考文献内原文 DOI 和 PubMed 编号均匹配。'+(word==='1'?'当前条目含撤稿相关字样。':'在当前条目中未检出指定撤稿字样。')+'无法确定该条目在发表时的写法。','Both the DOI and PMID match in the reference. '+(word==='1'?'The reference now contains a retraction-related term.':'The reference contains none of the terms checked.')+' The original wording at publication is unknown.')
+}
+function showRecord(){
+ const [id,n,d,nd,date,index,prev,first,gap,strict]=getRow(key);
+ $('track').replaceChildren();$('direct').replaceChildren();
+ write('selection','两日期相隔 '+gap+' 天，原文编号 '+id,gap+' days between dates · PMID '+id);
+ mark('track',date,L('表内撤稿日期','Date recorded for the retraction'),pm(n));
+ if(index)mark('track',index,L('Europe PMC 首次收录通知','Europe PMC first indexed the notice'));
+ mark('track',commits[prev][0],L('上一份 CSV 未找到相关标识','Preceding CSV with no matching identifier'),git(prev));
+ mark('track',commits[first][0],L('首次找到任一相关标识','First matching identifier'),git(first));
+ if(strict!==first)mark('track',commits[strict][0],L('首次同时匹配原文 DOI、PMID 和撤稿状态','First joint DOI, PMID and retraction match'),git(strict));
+ $('direct').append(anchor(pm(id),L('原文','Original')+' · '+d),anchor(pm(n),L('通知','Notice')+' · '+nd))
+}
+function filter(){
+ const q=$('search').value.trim().toLowerCase().replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi:\s*|pmid:\s*)/,'');
+ const hits=q?items.filter(r=>r.slice(0,4).some(v=>v.includes(q))):items;
+ $('results').replaceChildren();$('record').hidden=$('results').hidden=!hits.length;
+ write('status',hits.length+' 条匹配记录',hits.length+' matching records');if(!hits.length)return;
+ if(!hits.some(r=>r[0]===key))key=hits[0][0];
+ const fragment=document.createDocumentFragment();
+ for(const r of hits)fragment.append(new Option(r[0]+'　·　'+r[2],r[0]));
+ $('results').append(fragment);$('results').value=key;showRecord()
+}
+function refresh(){
+ document.documentElement.lang=en?'en':'zh';write('lang','English','中文');
+ for(const [id,pair]of Object.entries(copy))write(id,...pair);
+ $('examples').replaceChildren();
+ examples.forEach((r,i)=>$('examples').add(new Option(L('案例 ','Case ')+(i+1)+'　·　'+r[2]+'　·　'+r[5]+'　·　'+r[0],i)));
+ $('examples').value=String(sample);$('search').placeholder=L('输入原文或通知的 DOI 或 PMID','Article or notice DOI or PMID');
+ renderDots(days);showCase();filter();
+ $('thead').innerHTML='<tr>'+L(['统计版本','2024 年','2025 年','变化'],['File date','2024','2025','Change']).map(x=>'<th>'+x+'</th>').join('')+'</tr>';
+ $('tbody').innerHTML=[[L('各自年末','Each year-end'),'3,750','4,306','+14.8%'],['2026-12-18','6,523','6,042','−7.4%']].map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')
+}
+$('examples').onchange=e=>{sample=Number(e.target.value);key=examples[sample][0];$('search').value='';showCase();filter()};
+$('results').onchange=e=>{key=e.target.value;showRecord()};$('search').oninput=filter;
+$('metricA').onclick=()=>{mode=8;renderDots(days)};
+$('metricB').onclick=()=>{mode=10;renderDots(days)};
+$('lang').onclick=()=>{en=!en;refresh()};refresh();
+</script></body></html>
