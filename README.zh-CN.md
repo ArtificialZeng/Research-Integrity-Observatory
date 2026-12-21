@@ -20,12 +20,16 @@
 
 * **RetractionGap**　严格时序检验留下 25 条引用，来自 24 篇论文，涉及 23 篇已撤稿原文。时间差不能证明作者是否知情、其他渠道是否提示，也不能据此作不端归因。
 
+## 延伸复核
+
+* [一年后还有多少条未见于公开文件？](studies/RetractionGap/README.zh-CN.md)　从 Europe PMC 收录通知算起，满一年时，所选 **1,477 对中仍有 122 对**未见于追踪的公开文件。
+
 ## 离线复算
 
 下载[完整仓库](https://github.com/ArtificialZeng/Research-Integrity-Observatory/archive/refs/heads/main.zip)，解压后在浏览器中打开 HTML。在仓库根目录运行以下命令，需 Python 3.10 或以上版本。各专题列出来源、版本和校验值。
 
 ~~~sh
-(cd studies/RetractionGap && python3 verify.py && python3 case_test.py && python3 compare.py && python3 refresh.py)
+(cd studies/RetractionGap && python3 verify.py && python3 case_test.py && python3 compare.py && python3 refresh.py && python3 year_check.py)
 ~~~
 
 独立分析使用截至 2026 年 12 月 21 日 UTC 采集的公开数据。署名与数据许可见各专题。结论由本项目负责。
