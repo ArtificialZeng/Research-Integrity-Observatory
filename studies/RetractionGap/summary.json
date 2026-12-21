@@ -1,0 +1,60 @@
+{
+  "first_any": {
+    "N": 1485,
+    "minimum": 1,
+    "median": 70,
+    "at_least_90": 613,
+    "at_least_180": 371,
+    "at_least_365": 160,
+    "maximum": 635
+  },
+  "first_strict": {
+    "N": 1485,
+    "minimum": 1,
+    "median": 70,
+    "at_least_90": 615,
+    "at_least_180": 374,
+    "at_least_365": 160,
+    "maximum": 635
+  },
+  "calendar_late": 327,
+  "dips": 6,
+  "prefixes": 20,
+  "prefix_removed": [
+    "10.3892",
+    239,
+    1385
+  ],
+  "late_index": {
+    "N": 327,
+    "minimum": 8,
+    "median": 319,
+    "at_least_90": 325,
+    "at_least_180": 325,
+    "at_least_365": 123,
+    "maximum": 633
+  },
+  "indexed_by_yearend": 321,
+  "index_all": {
+    "N": 1484,
+    "minimum": -80,
+    "median": 52.0,
+    "at_least_90": 540,
+    "at_least_180": 365,
+    "at_least_365": 124,
+    "maximum": 633,
+    "late": 327,
+    "feed_earlier": 31
+  },
+  "dates_agree": {
+    "N": 896,
+    "minimum": -80,
+    "median": 46.0,
+    "at_least_90": 371,
+    "at_least_180": 240,
+    "at_least_365": 96,
+    "maximum": 633,
+    "late": 216,
+    "feed_earlier": 21
+  }
+}
