@@ -2,6 +2,17 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.zh-CN.md)
 
+## 公开数据研究记录
+
+**2 个专题 · 6 条记录** · [总索引](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.zh-CN.md#field-research-integrity-observatory)
+
+| 专题 | 一项报告结果 | 记录 |
+|---|---|---|
+| [会议论文中的问题引文](studies/ReferenceAudits/README.zh-CN.md) | 三场主会净增 74 篇检出问题引文的论文，其中 59 篇来自 EMNLP。 | [179](studies/ReferenceAudits/README.zh-CN.md#r179) · [203](studies/ReferenceAudits/README.zh-CN.md#r203) |
+| [论文产出的地域和学科构成](studies/PublicationShares/README.zh-CN.md) | 中国半导体论文数量自 2011 年起持续超过美国，比全部理工科早六至七年，取决于合著论文计数方式。 | [224](studies/PublicationShares/README.zh-CN.md#r224) · [225](studies/PublicationShares/README.zh-CN.md#r225) · [226](studies/PublicationShares/README.zh-CN.md#r226) · [232](studies/PublicationShares/README.zh-CN.md#r232) |
+
+这些记录由 Gemini（Carbon，High）依据公开资料整理，发布时未独立复算。部分记录使用同一批数据，或转述所引文献的研究结果。
+
 ## 一条公开撤稿记录可能晚多久？
 
 追踪通知收录、公开表首次出现与引用论文之间的时间差，并检验补录怎样改变年度趋势。

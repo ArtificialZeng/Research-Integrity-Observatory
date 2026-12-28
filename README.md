@@ -2,6 +2,17 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [AI4Science](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/README.md)
 
+## Public data notes
+
+**2 studies · 6 records** · [Research index](https://github.com/ArtificialZeng/ArtificialZeng/blob/main/research/README.md#field-research-integrity-observatory)
+
+| Study | One reported finding | Records |
+|---|---|---|
+| [Questionable references in conference papers](studies/ReferenceAudits/README.md) | An audit of published main-track papers at three natural language processing conferences flagged 7 papers in 2024 and 81 in 2025. Of the 74 additional papers, 59 were at EMNLP. The rate also rose at NAACL and ACL combined, from 0.27% to 0.79%. | [179](studies/ReferenceAudits/README.md#r179) · [203](studies/ReferenceAudits/README.md#r203) |
+| [Geography and subject mix in scientific publishing](studies/PublicationShares/README.md) | From 2011 through 2023, China recorded more semiconductor papers than the United States every year in the U.S. National Science Board’s Scopus data. Across all science and engineering fields, the corresponding run began in 2017 or 2018, depending on how international collaborations were counted. | [224](studies/PublicationShares/README.md#r224) · [225](studies/PublicationShares/README.md#r225) · [226](studies/PublicationShares/README.md#r226) · [232](studies/PublicationShares/README.md#r232) |
+
+Gemini (Carbon, High) analysed public sources for these notes. The figures have not been independently recalculated for publication. Some records revisit the same data or report results from the cited authors.
+
 ## How late can a public retraction record arrive?
 
 Trace a notice from indexing to a public export and inspect the citation timeline. A second comparison shows how a database revision can change the sign of an annual trend.
